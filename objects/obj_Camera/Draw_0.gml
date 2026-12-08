@@ -1,0 +1,31 @@
+var current_camera_x = camera_get_view_x(CAMERA);
+var current_camera_y = camera_get_view_y(CAMERA);
+
+draw_sprite(spr_Camera, 0, current_camera_x, current_camera_y);
+
+draw_sprite(spr_Cursor, 0, mouse_x, mouse_y);
+
+draw_sprite_part(spr_Camera_Bars, 0, 0, 0, 
+                obj_Player.hit_points/obj_Player.max_hit_points * sprite_get_width(spr_Camera_Bars), 
+                sprite_get_height(spr_Camera_Bars), 
+                current_camera_x + 8,
+                current_camera_y + 122)
+
+draw_sprite_part(spr_Camera_Bars, 0, 0, 0, 
+                obj_Player.over_heat_timer/obj_Player.over_heat_max * sprite_get_width(spr_Camera_Bars), 
+                sprite_get_height(spr_Camera_Bars), 
+                current_camera_x + 187,
+                current_camera_y + 122)
+
+for (var i = 0; i < instance_number(obj_Enemy_Bullet); i++) {
+    
+    var instance = instance_find(obj_Enemy_Bullet, i);
+    
+    var _dir = point_direction(mouse_x, mouse_y, instance.x, instance.y);
+    var _len = 9;
+    var _xoffset = lengthdir_x(_len, _dir);
+    var _yoffset = lengthdir_y(_len, _dir);
+    
+    draw_sprite_ext(spr_Warning, 0, mouse_x + _xoffset, mouse_y + _yoffset, 1, 1, _dir, c_white, 1);
+    
+}
