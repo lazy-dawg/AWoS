@@ -11,7 +11,7 @@ var _target_direction = point_direction(_xx, _yy, obj_Player.x, obj_Player.y);
 fire_timer++;
 if (fire_timer > fire_cooldown) {
     
-    shoot(_xx, _yy, _target_direction, 0, spr_Drone, obj_Enemy_Bullet);
+    shoot(_xx, _yy, _target_direction, 0, spr_Drone, obj_Enemy_Drone);
     fire_timer = 0
     
     fire_cooldown--

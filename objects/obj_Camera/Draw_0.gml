@@ -11,15 +11,18 @@ draw_sprite_part(spr_Camera_Bars, 0, 0, 0,
                 current_camera_x + 8,
                 current_camera_y + 122)
 
+if obj_Player.is_over_heated
+    draw_sprite(spr_Camera_Bars, 1, current_camera_x + 187, current_camera_y + 122)
+
 draw_sprite_part(spr_Camera_Bars, 0, 0, 0, 
                 obj_Player.over_heat_timer/obj_Player.over_heat_max * sprite_get_width(spr_Camera_Bars), 
                 sprite_get_height(spr_Camera_Bars), 
                 current_camera_x + 187,
                 current_camera_y + 122)
 
-for (var i = 0; i < instance_number(obj_Enemy_Bullet); i++) {
+for (var i = 0; i < instance_number(obj_Enemy_Drone); i++) {
     
-    var instance = instance_find(obj_Enemy_Bullet, i);
+    var instance = instance_find(obj_Enemy_Drone, i);
     
     var _dir = point_direction(mouse_x, mouse_y, instance.x, instance.y);
     var _len = 9;

@@ -1,13 +1,9 @@
 {
   "$GMObject":"",
-  "%Name":"obj_Enemy_Bullet",
-  "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":8,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-  ],
+  "%Name":"obj_Enemy_Parent",
+  "eventList":[],
   "managed":true,
-  "name":"obj_Enemy_Bullet",
+  "name":"obj_Enemy_Parent",
   "overriddenProperties":[],
   "parent":{
     "name":"Objects",
@@ -32,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_Drone",
-    "path":"sprites/spr_Drone/spr_Drone.yy",
+    "name":"spr_Unknown",
+    "path":"sprites/spr_Unknown/spr_Unknown.yy",
   },
   "spriteMaskId":null,
   "visible":true,
