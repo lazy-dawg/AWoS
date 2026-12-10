@@ -15,17 +15,15 @@ function damage_create(HP){
 ///@desc    This function runs the damage system, *prior to using this function 
 ///         damage_create must be run in the create event
 /// 
-///@param
+///@param {bool} invulnerable  Whether or not the instance is invulnerable to damage in this step
 /// 
-///@return
+///@return {bool} if damage was dealt to the instance in this step
 /// 
 function damage_step(invulnerable) {
     if (!is_array(damage))
         throw ("OUT_OF_TURN_EXCEPTION");
     
     if (hit_points <= 0) {
-        particle_system_spawn_particle(part_System_Poof, x, y);
-        
         instance_destroy();
     }
     
