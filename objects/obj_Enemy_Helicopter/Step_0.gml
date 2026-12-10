@@ -4,11 +4,6 @@ if (hit_points <= 0) {
     is_dying = true;
 }
 
-var cam_x = camera_get_view_x(CAMERA)
-var cam_y = camera_get_view_y(CAMERA)
-
-aim_dir = point_direction(x,y,obj_Player.x,obj_Player.y);
-
 if !is_dying
     move_dir = point_direction(x,y,wish_x,wish_y);
 
@@ -21,6 +16,11 @@ if (point_in_circle(x,y,wish_x,wish_y,ext_dist)) {
     spd += accel;
     
 }
+
+var cam_x = camera_get_view_x(CAMERA)
+var cam_y = camera_get_view_y(CAMERA)
+
+aim_dir = point_direction(x,y,obj_Player.x,obj_Player.y);
 
 if collision_rectangle(cam_x, cam_y, cam_x + obj_Camera.camera_width, cam_y + obj_Camera.camera_height, id, false, false)
     shoot_timer++;
@@ -39,8 +39,10 @@ if (shots_fired < 2 && shoot_timer > shoot_cooldown) {
         var left_aim = point_direction(left_pod_x, left_pod_y, obj_Player.x, obj_Player.y);
         var right_aim = point_direction(right_pod_x, right_pod_y, obj_Player.x, obj_Player.y);
         
-        shoot(left_pod_x, left_pod_y, left_aim + irandom_range(-2, 2));
-        shoot(right_pod_x, right_pod_y, right_aim + irandom_range(-2, 2));
+        with(shoot(left_pod_x, left_pod_y, left_aim + irandom_range(-2, 2), 2, obj_Enemy_Bullet))
+            attack_damage = 2;
+        with(shoot(right_pod_x, right_pod_y, right_aim + irandom_range(-2, 2), 2, obj_Enemy_Bullet))
+            attack_damage = 2;
         
         burst_timer = 0;
         shots_fired ++;

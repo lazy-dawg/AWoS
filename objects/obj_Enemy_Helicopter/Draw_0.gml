@@ -6,7 +6,7 @@ if (is_dying) {
     image_angle+=2;
     spd = 1;
     
-    if (image_xscale <= 0.5)   
+    if (image_xscale <= 0.7)   
         instance_destroy();
 } else
     image_angle = aim_dir;

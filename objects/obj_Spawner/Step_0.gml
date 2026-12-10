@@ -6,7 +6,7 @@ if (wave_buffer <= 0) {
     
     spawn_budget = wave_number * wave_strength_increase;
     wave_number++;
-    wave_buffer = 600;
+    wave_buffer = 300;
     
 }
 
@@ -16,7 +16,7 @@ if (spawn_budget > 0) {
     
     do {
         enemy = choose(enemies.drone, enemies.gunship, enemies.helicopter);
-    } until  enemy[1] <= spawn_budget;
+    } until enemy[1] <= spawn_budget;
     
     var _xx = irandom_range(-buffer, room_width + buffer)
     var _yy = irandom_range(-buffer, room_height + buffer)

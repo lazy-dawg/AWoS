@@ -9,4 +9,8 @@ rotation_speed = 0.2;
 aim_x = mouse_x;
 aim_y = mouse_y;
 
-damage_create(10);
+was_hit = false;
+
+damage_create(50);
+
+///Make it shoot guided rockets w/ r-click

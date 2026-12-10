@@ -1,4 +1,4 @@
-damage_step(false);
+was_hit = damage_step(false);
 
 if (hit_points <= 0) {
     instance_destroy();
