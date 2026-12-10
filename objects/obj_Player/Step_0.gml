@@ -1,5 +1,9 @@
 damage_step(false);
 
+if (hit_points <= 0) {
+    instance_destroy();
+}
+
 aim_x = lerp(aim_x, mouse_x, rotation_speed);
 aim_y = lerp(aim_y, mouse_y, rotation_speed);
 
@@ -14,7 +18,7 @@ image_angle = aim_dir;
 
 shoot_timer++;
 if (!is_over_heated && shoot_timer > 2 && mouse_check_button(mb_left)) {
-    shoot(x,y,aim_dir,2);
+    shoot(x,y,aim_dir+irandom_range(-2,2));
     shoot_timer = 0;
     over_heat_timer+=6;
     

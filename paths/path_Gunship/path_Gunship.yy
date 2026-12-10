@@ -1,0 +1,28 @@
+{
+  "$GMPath":"",
+  "%Name":"path_Gunship",
+  "closed":true,
+  "kind":1,
+  "name":"path_Gunship",
+  "parent":{
+    "name":"Scramble",
+    "path":"Scramble.yyp",
+  },
+  "points":[
+    {"speed":100.0,"x":416.0,"y":80.0,},
+    {"speed":100.0,"x":336.0,"y":64.0,},
+    {"speed":100.0,"x":272.0,"y":32.0,},
+    {"speed":100.0,"x":176.0,"y":32.0,},
+    {"speed":100.0,"x":96.0,"y":48.0,},
+    {"speed":100.0,"x":48.0,"y":128.0,},
+    {"speed":100.0,"x":48.0,"y":192.0,},
+    {"speed":100.0,"x":112.0,"y":240.0,},
+    {"speed":100.0,"x":192.0,"y":224.0,},
+    {"speed":100.0,"x":288.0,"y":240.0,},
+    {"speed":100.0,"x":384.0,"y":208.0,},
+    {"speed":100.0,"x":432.0,"y":144.0,},
+  ],
+  "precision":4,
+  "resourceType":"GMPath",
+  "resourceVersion":"2.0",
+}

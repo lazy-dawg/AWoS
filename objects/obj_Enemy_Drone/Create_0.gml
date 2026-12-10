@@ -1,5 +1,5 @@
 spd = 2;
-dir = 0;
+dir = point_direction(x,y,obj_Player.x,obj_Player.y);
 range = 1000;
 
 damage_create(1);

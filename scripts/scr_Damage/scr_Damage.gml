@@ -23,10 +23,6 @@ function damage_step(invulnerable) {
     if (!is_array(damage))
         throw ("OUT_OF_TURN_EXCEPTION");
     
-    if (hit_points <= 0) {
-        instance_destroy();
-    }
-    
     if (invulnerable)
         return false;
     

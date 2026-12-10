@@ -4,8 +4,8 @@ buffer = 32
 spawn_timer = 0;
 spawn_cooldown = 60;
 
-wave_number = 0;
-wave_buffer = 600;
+wave_number = 1;
+wave_buffer = 0;
 
 spawn_budget = 0;
 

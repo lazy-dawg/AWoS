@@ -1,0 +1,21 @@
+var cam_x = camera_get_view_x(CAMERA)
+var cam_y = camera_get_view_y(CAMERA)
+
+if (point_in_circle(x,y,wish_x,wish_y,2)) {
+    
+    var _breaker = 0;
+    
+    do {
+        
+        wish_x = irandom_range(cam_x, cam_x + obj_Camera.camera_width);
+        wish_y = irandom_range(cam_y, cam_y + obj_Camera.camera_height);
+        
+        _breaker++;
+        
+    } until (_breaker > 30) || (!point_in_circle(obj_Player.x,obj_Player.y,wish_x,wish_y,16) && 
+                                !collision_line(x,y,wish_x,wish_y,obj_Player,false,false) && 
+                                point_distance(x,y,wish_x,wish_y) > ext_dist * 4);
+    
+} 
+
+alarm[0] = wish_timer;

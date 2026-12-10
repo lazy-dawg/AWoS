@@ -1,0 +1,60 @@
+was_hit = damage_step(false);
+
+if (hit_points <= 0) {
+    is_dying = true;
+}
+
+var cam_x = camera_get_view_x(CAMERA)
+var cam_y = camera_get_view_y(CAMERA)
+
+aim_dir = point_direction(x,y,obj_Player.x,obj_Player.y);
+
+if !is_dying
+    move_dir = point_direction(x,y,wish_x,wish_y);
+
+if (point_in_circle(x,y,wish_x,wish_y,ext_dist)) {
+    
+    spd -= accel;
+    
+} else {
+    
+    spd += accel;
+    
+}
+
+if collision_rectangle(cam_x, cam_y, cam_x + obj_Camera.camera_width, cam_y + obj_Camera.camera_height, id, false, false)
+    shoot_timer++;
+
+if (shots_fired < 2 && shoot_timer > shoot_cooldown) {
+    
+    burst_timer++;
+    if (burst_timer >= burst_cooldown) {
+        
+        var left_pod_x = x + lengthdir_x(5, aim_dir + 90);
+        var left_pod_y = y + lengthdir_y(5, aim_dir + 90);
+        
+        var right_pod_x = x + lengthdir_x(5, aim_dir - 90);
+        var right_pod_y = y + lengthdir_y(5, aim_dir - 90);
+        
+        var left_aim = point_direction(left_pod_x, left_pod_y, obj_Player.x, obj_Player.y);
+        var right_aim = point_direction(right_pod_x, right_pod_y, obj_Player.x, obj_Player.y);
+        
+        shoot(left_pod_x, left_pod_y, left_aim + irandom_range(-2, 2));
+        shoot(right_pod_x, right_pod_y, right_aim + irandom_range(-2, 2));
+        
+        burst_timer = 0;
+        shots_fired ++;
+        
+    }
+    
+    if (shots_fired >= 2) {
+        shoot_timer = 0;
+        shots_fired = 0;
+    }
+    
+}
+
+spd = clamp(spd, 0, max_spd);
+
+x += lengthdir_x(spd, move_dir);
+y += lengthdir_y(spd, move_dir);

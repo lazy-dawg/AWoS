@@ -10,7 +10,7 @@
 ///@returns {ID.Instance}
 /// 
 function spawn_particle(x, y, angle, sprite, spd, dir){
-    var instance = instance_create_depth(x,y,100,obj_Particle,{sprite_index:sprite,image_angle:angle});
+    var instance = instance_create_depth(x,y,-1,obj_Particle,{sprite_index:sprite,image_angle:angle});
     
     with(instance) {
         self.spd = spd
