@@ -1,6 +1,9 @@
 damage_step(false);
 
-aim_dir = point_direction(x,y,mouse_x,mouse_y);
+aim_x = lerp(aim_x, mouse_x, rotation_speed);
+aim_y = lerp(aim_y, mouse_y, rotation_speed);
+
+aim_dir = point_direction(x, y, aim_x, aim_y);
 
 var camera_x = lerp(x, mouse_x, 0.5) - 120;
 var camera_y = lerp(y, mouse_y, 0.5) - 68;
@@ -13,7 +16,7 @@ shoot_timer++;
 if (!is_over_heated && shoot_timer > 2 && mouse_check_button(mb_left)) {
     shoot(x,y,aim_dir,2);
     shoot_timer = 0;
-    over_heat_timer+=8;
+    over_heat_timer+=6;
     
     spawn_particle(x+lengthdir_x(12,aim_dir),y+lengthdir_y(12,aim_dir),aim_dir,spr_Part_Dust,1+irandom(2),aim_dir+irandom_range(-45,45));
     obj_Camera.start_screen_shake(0.01, [1, 2], [0, 0], [aim_dir + 135, aim_dir + 225]);

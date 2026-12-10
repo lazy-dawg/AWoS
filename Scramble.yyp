@@ -38,6 +38,7 @@
     {"id":{"name":"obj_Player_Bullet","path":"objects/obj_Player_Bullet/obj_Player_Bullet.yy",},},
     {"id":{"name":"obj_Player","path":"objects/obj_Player/obj_Player.yy",},},
     {"id":{"name":"obj_Spawner","path":"objects/obj_Spawner/obj_Spawner.yy",},},
+    {"id":{"name":"Path1","path":"paths/Path1/Path1.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"lib_horrifi","path":"scripts/lib_horrifi/lib_horrifi.yy",},},
     {"id":{"name":"scr_Damage","path":"scripts/scr_Damage/scr_Damage.yy",},},

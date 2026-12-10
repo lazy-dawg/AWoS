@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_Helicopter",
-    "path":"sprites/spr_Helicopter/spr_Helicopter.yy",
+    "name":"spr_Gunship",
+    "path":"sprites/spr_Gunship/spr_Gunship.yy",
   },
   "spriteMaskId":null,
   "visible":true,
