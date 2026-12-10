@@ -20,6 +20,18 @@ draw_sprite_part(spr_Camera_Bars, 0, 0, 0,
                 current_camera_x + 187,
                 current_camera_y + 122)
 
+draw_sprite_part(spr_Camera_Missiles, 0, 0, 0, 
+                (obj_Player.rockets_fired / obj_Player.rocket_capacity) * sprite_get_width(spr_Camera_Missiles), 
+                sprite_get_height(spr_Camera_Missiles), 
+                current_camera_x + 183,
+                current_camera_y + 8)
+
+draw_sprite_part(spr_Camera_Missiles_Reloading, 0, 0, 0, 
+                (obj_Player.reloading_timer / 300) * sprite_get_width(spr_Camera_Missiles_Reloading), 
+                sprite_get_height(spr_Camera_Missiles_Reloading), 
+                current_camera_x + 183,
+                current_camera_y + 8)
+
 for (var i = 0; i < instance_number(obj_Enemy_Drone); i++) {
     
     var instance = instance_find(obj_Enemy_Drone, i);
