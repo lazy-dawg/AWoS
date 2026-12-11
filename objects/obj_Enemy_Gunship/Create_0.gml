@@ -24,6 +24,6 @@ was_hit = false;
 is_dying = false;
 dying_timer = 120;
 
-damage_create(50);
+damage_create(150);
 
 alarm[0] = 1;

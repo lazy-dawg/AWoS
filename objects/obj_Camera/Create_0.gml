@@ -98,3 +98,5 @@ horrifi_crt_set(true, 3)
 horrifi_noise_set(true, 0.05)
 
 #endregion
+
+camera_set_view_pos(CAMERA, room_width / 2 - camera_width / 2, room_height / 2 - camera_height / 2);

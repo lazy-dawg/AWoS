@@ -9,12 +9,15 @@ wave_buffer = 0;
 
 spawn_budget = 0;
 
-///Gunship cost 30 budget
-///Helicopter cost 10 Budget
-///Drones cost 1
-
 enemies = {
     drone : [obj_Enemy_Drone, 1],
     gunship : [obj_Enemy_Gunship, 20],
     helicopter : [obj_Enemy_Helicopter, 10]
+}
+
+global.stats = {
+    damages_done : 0,
+    targets_destroyed : 0,
+    bullets_fired : 0,
+    quality : 0
 }

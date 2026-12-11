@@ -1,1 +1,1 @@
-text = "exit";
+text = "Logged in as: .usr/admin";

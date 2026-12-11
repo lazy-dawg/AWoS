@@ -1,1 +1,1 @@
-text = "mute";
+text = "Welcome to AW_oS";

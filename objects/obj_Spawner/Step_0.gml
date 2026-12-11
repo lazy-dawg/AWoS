@@ -8,6 +8,24 @@ if (wave_buffer <= 0) {
     wave_number++;
     wave_buffer = 600;
     
+    instance_activate_object(inst_Tutorial);
+    with(inst_Tutorial) {
+        messages = [
+            "New Blips Detected On Radar \n Enemy Threat Level:" + string(1 + other.wave_number),
+            ""
+        ]
+        line = 0;
+        
+        finish = function() {
+            instance_deactivate_object(id);
+        }
+    }
+    
+    if wave_number == 11 {
+        global.stats.quality = obj_Player.hit_points / obj_Player.max_hit_points;
+        room_goto_next();
+    }
+    
 }
 
 if (spawn_budget > 0) {

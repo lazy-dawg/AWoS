@@ -42,3 +42,12 @@
     camera_set_view_angle(CAMERA, screen_shake_rotation);
 
 #endregion
+
+#region Tutorial
+
+if instance_exists(inst_Tutorial) {
+    inst_Tutorial.x = current_camera_x + 10;
+    inst_Tutorial.y = current_camera_y + 30;
+}
+
+#endregion

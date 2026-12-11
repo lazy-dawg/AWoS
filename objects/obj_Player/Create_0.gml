@@ -18,4 +18,4 @@ aim_y = mouse_y;
 
 was_hit = false;
 
-damage_create(50);
+damage_create(20);
