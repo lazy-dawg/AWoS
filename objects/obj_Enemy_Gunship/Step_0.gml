@@ -1,3 +1,5 @@
+///@desc Choose what weapon to shoot
+
 aim_dir = point_direction(x,y,obj_Player.x,obj_Player.y);
 
 was_hit = damage_step(false);

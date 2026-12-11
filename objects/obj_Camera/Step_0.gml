@@ -1,4 +1,4 @@
-///@desc Run targeting and camera target
+///@desc Run targeting and screenshake
 
 #region Targeting
 
@@ -22,7 +22,7 @@
     var screen_shake_y = 0;
     var screen_shake_rotation = 0;
 
-    if (screen_shake_duration > 0) {
+    if (screen_shake_duration > 0 && global.screenshake) {
         
         //Randomness
         var rand_magnitude = irandom_range(screen_shake_magnitude[0], screen_shake_magnitude[1]);
@@ -35,8 +35,6 @@
         screen_shake_duration--;
         
     }
-    
-    
 
     camera_set_view_pos(CAMERA, lerp(current_camera_x, wish_camera_x, 0.1) + screen_shake_x, lerp(current_camera_y, wish_camera_y, 0.1) + screen_shake_y);
     camera_set_view_angle(CAMERA, screen_shake_rotation);

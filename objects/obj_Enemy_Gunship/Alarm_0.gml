@@ -1,3 +1,5 @@
+///@desc Choosing spawn location outside of camera
+
 var _pos = 0;
 var _steps = 50;
 
@@ -13,7 +15,7 @@ do {
     _x = path_get_x(path_index, _pos);
     _y = path_get_y(path_index, _pos);
     
-} until (point_in_rectangle(_x, _y, 
-                            current_camera_x, current_camera_y, 
-                            current_camera_x + obj_Camera.camera_width, current_camera_y + obj_Camera.camera_height) ||
+} until (collision_rectangle(current_camera_x, current_camera_y, 
+                            current_camera_x + obj_Camera.camera_width, current_camera_y + obj_Camera.camera_height,
+                            id, false, false) ||
          _pos >= 1)

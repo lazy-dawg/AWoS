@@ -1,11 +1,4 @@
-/* 
- * Spawns
- * Moves to area in the camera view
- * Shoots a few rockets 
- * Moves to new area in the camera view
- * shoots a few rockets
- * repeat
- */
+///@desc Setup Variables
 
 damage_create(20);
 

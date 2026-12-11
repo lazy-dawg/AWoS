@@ -1,4 +1,5 @@
 messages = [ 
+"",    
 @"Please Enter Credentials
 > Username: Admin
 > Password: ***********
@@ -34,5 +35,5 @@ line_pause = 40;
 
 finish = function() {
     if mouse_check_button_released(mb_any)
-        room_goto_next();
+        room_transition(room_next(room));
 }

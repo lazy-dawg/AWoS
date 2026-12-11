@@ -1,3 +1,5 @@
+///@desc Draw sprite, and dying animation
+
 draw_self();
 
 if (is_dying) {

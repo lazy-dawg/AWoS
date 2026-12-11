@@ -87,8 +87,10 @@ draw_set_font(fnt_Main);
 
 #region Horri-fi Setup
 
+//Enable for future use
 horrifi_enable(true);
 
+//Set parameters
 horrifi_bloom_set(true, 20, 0.8, 0.8)
 horrifi_chromaticab_set(true, 0.1)
 horrifi_scanlines_set(true, 0.1)
@@ -99,4 +101,5 @@ horrifi_noise_set(true, 0.05)
 
 #endregion
 
+//Move camera to center of room by default
 camera_set_view_pos(CAMERA, room_width / 2 - camera_width / 2, room_height / 2 - camera_height / 2);

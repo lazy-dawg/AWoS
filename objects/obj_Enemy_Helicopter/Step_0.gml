@@ -1,21 +1,29 @@
+///@desc Move, shoot, and take damage
+
 was_hit = damage_step(false);
 
 if (hit_points <= 0) {
     is_dying = true;
 }
 
+//Dying code
 if !is_dying
     move_dir = point_direction(x,y,wish_x,wish_y);
 
-if (point_in_circle(x,y,wish_x,wish_y,ext_dist)) {
-    
-    spd -= accel;
-    
-} else {
-    
-    spd += accel;
-    
-}
+#region Acceleration
+
+    //Accel and decel before and after moving
+    if (point_in_circle(x,y,wish_x,wish_y,ext_dist)) {
+        
+        spd -= accel;
+        
+    } else {
+        
+        spd += accel;
+        
+    }
+
+#endregion
 
 var cam_x = camera_get_view_x(CAMERA)
 var cam_y = camera_get_view_y(CAMERA)
@@ -25,19 +33,24 @@ aim_dir = point_direction(x,y,obj_Player.x,obj_Player.y);
 if collision_rectangle(cam_x, cam_y, cam_x + obj_Camera.camera_width, cam_y + obj_Camera.camera_height, id, false, false)
     shoot_timer++;
 
+//Shoot in bursts
 if (shots_fired < 2 && shoot_timer > shoot_cooldown) {
     
     burst_timer++;
     if (burst_timer >= burst_cooldown) {
         
-        var left_pod_x = x + lengthdir_x(5, aim_dir + 90);
-        var left_pod_y = y + lengthdir_y(5, aim_dir + 90);
+        #region Shooting pattern (2 shots from different cannons on either side of the sprite)
         
-        var right_pod_x = x + lengthdir_x(5, aim_dir - 90);
-        var right_pod_y = y + lengthdir_y(5, aim_dir - 90);
+            var left_pod_x = x + lengthdir_x(5, aim_dir + 90);
+            var left_pod_y = y + lengthdir_y(5, aim_dir + 90);
+            
+            var right_pod_x = x + lengthdir_x(5, aim_dir - 90);
+            var right_pod_y = y + lengthdir_y(5, aim_dir - 90);
+            
+            var left_aim = point_direction(left_pod_x, left_pod_y, obj_Player.x, obj_Player.y);
+            var right_aim = point_direction(right_pod_x, right_pod_y, obj_Player.x, obj_Player.y);
         
-        var left_aim = point_direction(left_pod_x, left_pod_y, obj_Player.x, obj_Player.y);
-        var right_aim = point_direction(right_pod_x, right_pod_y, obj_Player.x, obj_Player.y);
+        #endregion
         
         with(shoot(left_pod_x, left_pod_y, left_aim + irandom_range(-2, 2), 1, obj_Enemy_Bullet))
             attack_damage = 2;

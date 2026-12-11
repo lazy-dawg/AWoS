@@ -1,3 +1,5 @@
+///@desc Spawn Particles
+
 spawn_particle(x,y,move_dir,spr_Part_Destroy, spd, move_dir);
     
 repeat(8)

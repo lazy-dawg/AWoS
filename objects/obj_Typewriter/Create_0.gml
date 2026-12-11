@@ -1,3 +1,5 @@
+///@desc Setup Variables
+
 messages = [];
 
 line = 0;
@@ -8,6 +10,7 @@ stop = false;
 line_timer = 0;
 line_pause = 0;
 
+//End function
 finish = function() {
     
 }

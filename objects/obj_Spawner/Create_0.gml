@@ -1,3 +1,5 @@
+///@desc Setup Variables
+
 randomize();
 
 buffer = 32
@@ -9,12 +11,14 @@ wave_buffer = 0;
 
 spawn_budget = 0;
 
+//Enemy Types
 enemies = {
     drone : [obj_Enemy_Drone, 1],
     gunship : [obj_Enemy_Gunship, 20],
     helicopter : [obj_Enemy_Helicopter, 10]
 }
 
+//Reset Stats
 global.stats = {
     damages_done : 0,
     targets_destroyed : 0,

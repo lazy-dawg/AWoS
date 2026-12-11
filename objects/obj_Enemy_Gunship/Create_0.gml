@@ -1,9 +1,9 @@
-///Spawn on path, but outside of camera
-///Follow path
-///Shoot at Player with random weapon
+///@desc Setup Variables
 
+//Moving
 path_start(path_Gunship, 1, path_action_continue, true);
 
+//Weapon loadout
 weapons = { 
   //name : [damage, bullet_speed, burst_count, fire_rate, fire_cooldown, chance_of_firing, bullet_index]
     howitzer : [5, 1, 1, -1, 600, 0.05, 2],
@@ -12,6 +12,7 @@ weapons = {
 }
 firing = weapons.machinegun;
 
+//Variables
 shoot_timer = 0;
 shots_fired = 0;
 

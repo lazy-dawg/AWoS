@@ -7,7 +7,7 @@
 ///@param {Asset.GMObject, ID.Instance} type    Type of bullet object to use
 /// 
 ///@return {ID.Instance} the bullet instance
-
+/// 
 function shoot(x,y,dir, index = 0, type = obj_Player_Bullet){
     var _instance = instance_create_depth(x,y,depth,type);
     

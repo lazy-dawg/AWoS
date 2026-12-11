@@ -1,3 +1,5 @@
+///@desc Spawn particles
+
 spawn_particle(x,y,image_angle,spr_Part_Destroy, 1, image_angle);
 spawn_particle(x,y,image_angle+45,spr_Part_Destroy, 1, image_angle+45);
 spawn_particle(x,y,image_angle-45,spr_Part_Destroy, 1, image_angle-45);

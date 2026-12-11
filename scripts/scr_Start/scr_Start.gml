@@ -1,3 +1,5 @@
+///@desc Startup Global Variables
+
 global.mute = false;
 global.screenshake = true;
 

@@ -5,8 +5,8 @@
   "kind":1,
   "name":"path_Gunship",
   "parent":{
-    "name":"Scramble",
-    "path":"Scramble.yyp",
+    "name":"Misc",
+    "path":"folders/Misc.yy",
   },
   "points":[
     {"speed":100.0,"x":448.0,"y":80.0,},

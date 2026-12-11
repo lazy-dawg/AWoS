@@ -5,14 +5,17 @@ image_alpha = 1;
 
 image_angle = dir;
 
+//Out of bounds
 if point_distance(0, 0, x, y) > range {
     instance_destroy();
 }
 
+//Damage enemy
 var instance = instance_place(x,y,obj_Enemy_Parent);
 if (instance) {
     array_push(instance.damage, 1);
     
+    //Spawn particles
     repeat(irandom(2)) {
         var _part_dir = dir + 180 + irandom_range(-45,45)
         

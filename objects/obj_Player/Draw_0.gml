@@ -1,3 +1,5 @@
+///@desc Draw self
+
 draw_self()
 
 if (was_hit)

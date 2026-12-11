@@ -1,6 +1,7 @@
 messages = [ 
-@"read ETP_20XX07XX_18XX.txt
-Accessing File: ETP_20XX07XX_18XX.txt
+"",    
+@"read ETP_20XX07XX_18XX.enc
+Accessing File: ETP_20XX07XX_18XX.enc
 Password: **************
 Decrypting...",
 @">-ENCRYPTED TRANSMISSION:
@@ -20,12 +21,13 @@ Decrypting...",
 Would you like to view? Y/N
     
 Y",
-@"play BB_SA2_20XX07XX_19XX.mp4"
+@"play BB_SAT2_20XX07XX_19XX.mp4",
+""
 ]
 
 reg_type_speed = 0.3;
 line_pause = 30;
 
 finish = function() {
-    room_goto_next();
+    room_goto(rm_Playroom);
 }

@@ -1,3 +1,5 @@
+///@desc Setup Variables
+
 spd = 2;
 accel = 0.01;
 dir = 0;

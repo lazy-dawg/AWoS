@@ -20,6 +20,7 @@
   "height":5,
   "HTile":false,
   "layers":[
+    {"$GMImageLayer":"","%Name":"068069fd-842d-4d76-8abf-e7f2aa6b7faa","blendMode":0,"displayName":"Layer 1","isLocked":false,"name":"068069fd-842d-4d76-8abf-e7f2aa6b7faa","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
     {"$GMImageLayer":"","%Name":"d28a8d91-f703-4c4f-8d8f-7117d3d399b6","blendMode":0,"displayName":"default","isLocked":false,"name":"d28a8d91-f703-4c4f-8d8f-7117d3d399b6","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_Camera_Bars",
