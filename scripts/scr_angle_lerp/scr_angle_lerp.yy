@@ -1,9 +1,9 @@
 {
   "$GMScript":"v1",
-  "%Name":"scr_angle_lerp",
+  "%Name":"scr_Angle_lerp",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"scr_angle_lerp",
+  "name":"scr_Angle_lerp",
   "parent":{
     "name":"Scripts",
     "path":"folders/Scripts.yy",

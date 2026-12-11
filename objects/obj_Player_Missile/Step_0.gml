@@ -4,6 +4,8 @@ if point_distance(x,y,obj_Player.x,obj_Player.y) < point_distance(mouse_x,mouse_
 x += lengthdir_x(spd, dir);
 y += lengthdir_y(spd, dir);
 
+spd += accel;
+
 image_angle = dir;
 
 if point_distance(0, 0, x, y) > range {
@@ -12,12 +14,24 @@ if point_distance(0, 0, x, y) > range {
 
 var instance = instance_place(x,y,obj_Enemy_Parent);
 if (instance) {
-    array_push(instance.damage, 10);
+    var _list = ds_list_create();
+    collision_circle_list(x,y,16,obj_Enemy_Parent,false,false,_list,false);
     
-    repeat(irandom(6)) {
-        var _part_dir = dir + 180 + irandom_range(-45,45);
+    for (var i = 0; i < ds_list_size(_list); i++) {
+        var _inst = _list[| i];
         
-        spawn_particle(x,y,dir+180,spr_Part_Dust,0.1,dir+180);
+        array_push(instance.damage, 5);
+    }
+    
+    ds_list_destroy(_list);
+    
+    array_push(instance.damage, 5);
+    
+    var _particles = irandom_range(6, 12);
+    for (var i = 0 ; i < _particles; i++) {
+        var _part_dir = dir + (360 / _particles) * i;
+        
+        spawn_particle(x,y,_part_dir,spr_Part_Dust,random_range(1,2),_part_dir);
     }
     
     instance_destroy();

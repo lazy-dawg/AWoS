@@ -24,3 +24,5 @@ if (was_hit)
     sprite_index = spr_Gunship_Flash;
 else
     sprite_index = spr_Gunship;
+
+draw_sprite(spr_Targeting, 0, x, y);

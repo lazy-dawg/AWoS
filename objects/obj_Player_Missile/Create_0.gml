@@ -1,4 +1,5 @@
-spd = 4;
+spd = 2;
+accel = 0.01;
 dir = 0;
 range = 2000;
 

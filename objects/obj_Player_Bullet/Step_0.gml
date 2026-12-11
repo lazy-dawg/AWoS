@@ -1,6 +1,8 @@
 x += lengthdir_x(spd, dir);
 y += lengthdir_y(spd, dir);
 
+image_alpha = 1;
+
 image_angle = dir;
 
 if point_distance(0, 0, x, y) > range {

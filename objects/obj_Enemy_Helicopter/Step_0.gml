@@ -39,9 +39,9 @@ if (shots_fired < 2 && shoot_timer > shoot_cooldown) {
         var left_aim = point_direction(left_pod_x, left_pod_y, obj_Player.x, obj_Player.y);
         var right_aim = point_direction(right_pod_x, right_pod_y, obj_Player.x, obj_Player.y);
         
-        with(shoot(left_pod_x, left_pod_y, left_aim + irandom_range(-2, 2), 2, obj_Enemy_Bullet))
+        with(shoot(left_pod_x, left_pod_y, left_aim + irandom_range(-2, 2), 1, obj_Enemy_Bullet))
             attack_damage = 2;
-        with(shoot(right_pod_x, right_pod_y, right_aim + irandom_range(-2, 2), 2, obj_Enemy_Bullet))
+        with(shoot(right_pod_x, right_pod_y, right_aim + irandom_range(-2, 2), 1, obj_Enemy_Bullet))
             attack_damage = 2;
         
         burst_timer = 0;

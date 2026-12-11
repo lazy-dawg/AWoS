@@ -1,9 +1,9 @@
 {
   "$GMScript":"v1",
-  "%Name":"scr_shoot",
+  "%Name":"scr_Shoot",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"scr_shoot",
+  "name":"scr_Shoot",
   "parent":{
     "name":"Scripts",
     "path":"folders/Scripts.yy",

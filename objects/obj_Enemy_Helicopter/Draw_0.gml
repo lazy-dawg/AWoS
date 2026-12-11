@@ -15,3 +15,5 @@ if (was_hit)
     sprite_index = spr_Helicopter_Flash;
 else
     sprite_index = spr_Helicopter;
+
+draw_sprite(spr_Targeting, 0, x, y);

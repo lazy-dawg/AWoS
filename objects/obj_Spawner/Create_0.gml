@@ -15,6 +15,6 @@ spawn_budget = 0;
 
 enemies = {
     drone : [obj_Enemy_Drone, 1],
-    gunship : [obj_Enemy_Gunship, 30],
+    gunship : [obj_Enemy_Gunship, 20],
     helicopter : [obj_Enemy_Helicopter, 10]
 }

@@ -1,3 +1,6 @@
+if !instance_exists(obj_Player)
+    exit;
+
 var current_camera_x = camera_get_view_x(CAMERA);
 var current_camera_y = camera_get_view_y(CAMERA);
 
@@ -32,9 +35,9 @@ draw_sprite_part(spr_Camera_Missiles_Reloading, 0, 0, 0,
                 current_camera_x + 183,
                 current_camera_y + 8)
 
-for (var i = 0; i < instance_number(obj_Enemy_Drone); i++) {
+for (var i = 0; i < instance_number(obj_Enemy_Parent); i++) {
     
-    var instance = instance_find(obj_Enemy_Drone, i);
+    var instance = instance_find(obj_Enemy_Parent, i);
     
     var _dir = point_direction(mouse_x, mouse_y, instance.x, instance.y);
     var _len = 9;

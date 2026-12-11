@@ -4,6 +4,8 @@
 depth = -1;
 window_set_cursor(cr_none);
 
+draw_set_font(fnt_Main);
+
 #region General
 
     view_enabled = true;
