@@ -59,10 +59,10 @@ if (shots_fired < 2 && shoot_timer > shoot_cooldown) {
             
         #endregion
         
-        with(shoot(left_pod_x, left_pod_y, left_aim + irandom_range(-2, 2), 1, obj_Enemy_Bullet))
-            attack_damage = 2;
-        with(shoot(right_pod_x, right_pod_y, right_aim + irandom_range(-2, 2), 1, obj_Enemy_Bullet))
-            attack_damage = 2;
+        with(shoot(left_pod_x, left_pod_y, left_aim + irandom_range(-5, 5), 1, obj_Enemy_Bullet))
+            attack_damage = 1;
+        with(shoot(right_pod_x, right_pod_y, right_aim + irandom_range(-5, 5), 1, obj_Enemy_Bullet))
+            attack_damage = 1;
         
         burst_timer = 0;
         shots_fired ++;

@@ -78,8 +78,10 @@ vec4 blur(vec2 uv)
 vec2 crt_curve( vec2 uv )
 {
 	uv = uv*2.-1.;
-	vec2 uvoff = abs(uv.xy) / vec2(curve.x, curve.y);
+    
+	vec2 uvoff = abs(uv.yx) / vec2(curve.x, curve.y);
 	uv = uv + uv * uvoff * uvoff;
+    
 	uv = uv * .5 + .5;
 	return uv;
 }
@@ -97,7 +99,13 @@ void main()
 	if ( enable[1] > .5 ) color.rgb = v_vColour.rgb * chromatic(mainUv, chab_intensity * 0.01);
 	
 	// Scanlines
-	if ( enable[4] > .5 ) color.rgb *= (1.-scan_strength)+(sin(mainUv.y*1024.)*scan_strength);
+	if ( enable[4] > .5 ) 
+    {
+        float scroll_speed = 1.5;
+        float wave = sin(mainUv.y * 1024.0 - time * scroll_speed);
+        
+        color.rgb *= (1.-scan_strength) + (wave*scan_strength);
+    }
 	
 	// Bloom
 	if ( enable[0] > .5 ) color.rgb += blur(mainUv).rgb;

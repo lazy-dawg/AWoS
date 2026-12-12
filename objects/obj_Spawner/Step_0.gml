@@ -3,13 +3,13 @@
 #region Wave System
 
     wave_buffer--;
-    if (wave_buffer <= 0) {
+    if (wave_buffer <= 0 && !game_over) {
         //Natural threat increase
         var wave_strength_increase = 2;
         
         spawn_budget = wave_number * wave_strength_increase;
         wave_number++;
-        wave_buffer = 600;
+        wave_buffer = 300;
         
         //Tell player about new wave
         instance_activate_object(inst_Tutorial);
@@ -25,14 +25,18 @@
             }
         }
         
-        if wave_number == 11 {
-            global.stats.quality = obj_Player.hit_points / obj_Player.max_hit_points;
-            room_goto_next();
-        }
-        
     }
 
 #endregion
+
+if (wave_number == 11) {
+    game_over = true;
+}
+
+if (game_over && !instance_exists(obj_Enemy_Parent)) {
+    global.stats.quality = obj_Player.hit_points / obj_Player.max_hit_points;
+    room_goto_next();
+}
 
 #region Spawning
 

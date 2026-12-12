@@ -1,9 +1,9 @@
 ///@desc Setup Variables
 
-damage_create(20);
+damage_create(10);
 
-wish_x = 0;
-wish_y = 0;
+wish_x = irandom(room_width);
+wish_y = irandom(room_height);
 wish_timer = 120;
 
 accel = 0.1;

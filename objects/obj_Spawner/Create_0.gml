@@ -25,3 +25,5 @@ global.stats = {
     bullets_fired : 0,
     quality : 0
 }
+
+game_over = false;

@@ -17,7 +17,7 @@ was_hit = damage_step(false);
 if (hit_points <= 0) {
     instance_destroy();
     global.stats.quality = 0;
-    room_transition(room_next(room));
+    room_goto_next();
 }
 
 //Slow turn
@@ -83,3 +83,7 @@ image_angle = aim_dir;
     }
 
 #endregion
+
+if keyboard_check(vk_anykey) {
+    game_set_speed(240, gamespeed_fps);
+} else game_set_speed(60, gamespeed_fps);

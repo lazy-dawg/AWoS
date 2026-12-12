@@ -91,10 +91,10 @@ horrifi_enable(true);
 //Set parameters
 horrifi_bloom_set(true, 20, 0.8, 0.8)
 horrifi_chromaticab_set(true, 0.1)
-horrifi_scanlines_set(true, 0.1)
+horrifi_scanlines_set(true, 0.3)
 horrifi_vhs_set(false, 0)
 horrifi_vignette_set(false, 0, 0)
-horrifi_crt_set(true, 2)
+horrifi_crt_set(true, 4)
 horrifi_noise_set(true, 0.05)
 
 #endregion

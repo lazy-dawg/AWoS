@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.30349207,
+  "duration":0.121496595,
   "exportDir":"",
   "name":"snd_Shoot",
   "parent":{
