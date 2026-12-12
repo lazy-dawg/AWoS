@@ -1,5 +1,8 @@
 ///@desc Choose what weapon to shoot
 
+if !instance_exists(obj_Player)
+    exit;
+
 aim_dir = point_direction(x,y,obj_Player.x,obj_Player.y);
 
 was_hit = damage_step(false);
@@ -19,6 +22,8 @@ if (shots_fired < firing[2] && shoot_timer > firing[4]) {
         
         with(shoot(x, y, aim_dir + irandom_range(-5, 5), firing[6], obj_Enemy_Bullet))
             attack_damage = other.firing[0];
+        
+        audio_play_sound(snd_Shoot,0,false,random_range(0.3, 0.5), 0, random_range(0.9, 1.1))
         
         burst_timer = 0;
         shots_fired ++;

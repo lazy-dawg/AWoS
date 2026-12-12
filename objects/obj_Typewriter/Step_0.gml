@@ -5,7 +5,8 @@ var message = messages[line];
 var _len = string_length(message);
 if (char_count < _len) {
     char_count += type_speed;
-    audio_play_sound(snd_Typewriter, 0, false, random_range(0.9,1.1), 0, random_range(0.9,1.1))
+    
+    audio_play_sound(snd_Typewriter, 0, false, random_range(0.1,0.3), 0, random_range(0.9,1.1))
 } else if line < array_length(messages) - 1 {
     line_timer+=type_speed;
     if (line_timer >= line_pause) {//Continue line

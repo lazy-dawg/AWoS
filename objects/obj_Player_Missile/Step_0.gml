@@ -17,7 +17,7 @@ if point_distance(0, 0, x, y) > range {
 }
 
 //Particle Trail
-if random(1) < 0.5
+if random(1) < 0.25
     spawn_particle(x,y,0,spr_Part_Dust,0,0);
 
 

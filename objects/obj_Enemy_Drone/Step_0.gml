@@ -1,5 +1,8 @@
 ///@desc Move, attack, and take damage
 
+if !instance_exists(obj_Player)
+    exit;
+
 damage_step(false);
 
 if (hit_points <= 0) {

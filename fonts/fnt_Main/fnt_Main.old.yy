@@ -119,8 +119,8 @@
   "maintainGms1Font":false,
   "name":"fnt_Main",
   "parent":{
-    "name":"Scramble",
-    "path":"Scramble.yyp",
+    "name":"Misc",
+    "path":"folders/Misc.yy",
   },
   "pointRounding":0,
   "ranges":[

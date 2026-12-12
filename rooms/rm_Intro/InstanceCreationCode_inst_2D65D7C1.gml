@@ -19,13 +19,14 @@ Decrypting...",
 ",
 @"1 Attachment(s) are connected
 Would you like to view? Y/N
-    
+            
+         
 Y",
 @"play BB_SAT2_20XX07XX_19XX.mp4",
 ""
 ]
 
-reg_type_speed = 0.3;
+reg_type_speed = 0.2;
 line_pause = 30;
 
 finish = function() {

@@ -1,5 +1,8 @@
 ///@desc Move, shoot, and take damage
 
+if !instance_exists(obj_Player)
+    exit;
+
 was_hit = damage_step(false);
 
 if (hit_points <= 0) {
@@ -49,7 +52,8 @@ if (shots_fired < 2 && shoot_timer > shoot_cooldown) {
             
             var left_aim = point_direction(left_pod_x, left_pod_y, obj_Player.x, obj_Player.y);
             var right_aim = point_direction(right_pod_x, right_pod_y, obj_Player.x, obj_Player.y);
-        
+            audio_play_sound(snd_Shoot,0,false,random_range(0.2, 0.4), 0, random_range(0.9, 1.1))
+            
         #endregion
         
         with(shoot(left_pod_x, left_pod_y, left_aim + irandom_range(-2, 2), 1, obj_Enemy_Bullet))

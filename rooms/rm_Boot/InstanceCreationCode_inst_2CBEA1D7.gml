@@ -1,5 +1,4 @@
 messages = [ 
-"",    
 @"Please Enter Credentials
 > Username: Admin
 > Password: ***********
@@ -30,7 +29,7 @@ Please wait a moment...",
 "
 ]
 
-reg_type_speed = 0.3;
+reg_type_speed = 0.2;
 line_pause = 40;
 
 finish = function() {

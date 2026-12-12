@@ -33,6 +33,8 @@ image_angle = aim_dir;
         spawn_particle(x+lengthdir_x(12,aim_dir),y+lengthdir_y(12,aim_dir),aim_dir,spr_Part_Dust,1+irandom(2),aim_dir+irandom_range(-45,45));
         obj_Camera.start_screen_shake(0.01, [1, 2], [0, 0], [aim_dir + 135, aim_dir + 225]);
         
+        audio_play_sound(snd_Shoot, 0, false, random_range(0.6,0.8), 0, random_range(0.9, 1.1));
+        
         global.stats.bullets_fired++;
     }
     if (over_heat_timer > over_heat_max)
@@ -54,6 +56,8 @@ image_angle = aim_dir;
         
         spawn_particle(x+lengthdir_x(12,aim_dir),y+lengthdir_y(12,aim_dir),aim_dir,spr_Part_Dust,1+irandom(2),aim_dir+irandom_range(-45,45));
         obj_Camera.start_screen_shake(0.01, [5, 9], [0, 0], [aim_dir + 135, aim_dir + 225]);
+        
+        audio_play_sound(snd_Shoot, 0, false, random_range(0.8,1), 0, random_range(0.9, 1.1));
         
         global.stats.bullets_fired++;
     }

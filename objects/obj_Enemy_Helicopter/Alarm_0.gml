@@ -1,5 +1,8 @@
 ///@desc Choose where to move
 
+if !instance_exists(obj_Player)
+    exit;
+
 var cam_x = camera_get_view_x(CAMERA)
 var cam_y = camera_get_view_y(CAMERA)
 
