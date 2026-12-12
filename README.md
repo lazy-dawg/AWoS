@@ -1,20 +1,16 @@
 # Scramble
 
-Gambler's Jam Submission```
-
-&#x20;    \_\_\_        \_\_       \_\_\_\_  
-
-&#x20;   / \\ \\      / /   \_\_\_/ \_\_\_| 
-
-&#x20;  / \_ \\ \\ /\\ / /   / \_ \\\_\_\_ \\ 
-
-&#x20; / \_\_\_ \\ V  V /   | (\_) |\_\_) |
-
-&#x20;/\_/   \\\_\\\_/\\\_/     \\\_\_\_/\_\_\_\_/ 
+Gambler's Jam Submission
 
 ```
+    ___ _       __        _____
+   /   | |     / /  ____ / ___/
+  / /| | | /| / /  / __ \\__ \ 
+ / ___ | |/ |/ /  / /_/ /__/ / 
+/_/  |_|__/|__/   \____/____/  
+```
 
-\## AW oS
+## AW oS
 
 
 
@@ -22,9 +18,9 @@ Made By Lazy Dawg with <3 in one week for the MFG Gambler's Jam.
 
 
 
-\---
+---
 
-\### Themes:
+### Themes:
 
 Crank it Up to Eleven.
 
@@ -38,16 +34,15 @@ Mouse only is self-explanatory.
 
 
 
-\### Core gameplay
+### Core gameplay
 
 Core gameplay consists of fighting off hordes of enemies before they come crashing upon you.  The waves do not take breaks, they spawn often.  The experimental anti-weapon defense system (AWDS™) is the player's to command: equipped with rockets, built in radar, and a fully automatic 5mm machine gun, it can handle most of any combat situation.  
 
 
 
-\### Credits:
+### Credits:
 
 ```
-
 > Credits: 
 
 |
@@ -63,7 +58,6 @@ Core gameplay consists of fighting off hordes of enemies before they come crashi
 |
 
 >-and a special shout out to playtesters!
-
 ```
 
 
