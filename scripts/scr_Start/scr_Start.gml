@@ -9,3 +9,6 @@ global.stats = {
     bullets_fired : 0,
     quality : 0
 }
+
+
+global.paused = false;

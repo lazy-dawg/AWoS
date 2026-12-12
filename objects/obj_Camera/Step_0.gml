@@ -1,5 +1,11 @@
 ///@desc Run targeting and screenshake
 
+if !audio_is_playing(snd_Music_Nether_Glacier)
+    audio_play_sound(snd_Music_Nether_Glacier, 10, true, 0.2);
+
+//Set audio
+audio_master_gain(real(!global.mute));
+
 #region Targeting
 
     if (target != noone) {

@@ -23,6 +23,7 @@ if (!failure) {
 |-Programming: Lazy Dawg
 |-Music: Cinnebula
 |-Sprites: Lazy Dawg
+|-Effects: Gizmo199
 |
 |-Special shout out to playtesters!
 |

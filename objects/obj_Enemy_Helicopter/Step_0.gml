@@ -1,5 +1,8 @@
 ///@desc Move, shoot, and take damage
 
+if (global.paused)
+    exit;
+
 if !instance_exists(obj_Player)
     exit;
 

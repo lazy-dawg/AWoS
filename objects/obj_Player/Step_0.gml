@@ -1,5 +1,16 @@
 ///@desc Shoot, take damage, move camera, slow turn, handle player input 
 
+if mouse_check_button_pressed(mb_middle)
+    global.paused = !global.paused
+
+if (global.paused && !instance_exists(obj_Pause_Menu))
+    instance_create_depth(-32,-32,-100,obj_Pause_Menu);
+if (!global.paused && instance_exists(obj_Pause_Menu))
+    instance_destroy(obj_Pause_Menu);
+
+if (global.paused)
+    exit;
+
 was_hit = damage_step(false);
 
 //When ded

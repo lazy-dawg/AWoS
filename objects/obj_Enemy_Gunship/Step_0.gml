@@ -1,5 +1,8 @@
 ///@desc Choose what weapon to shoot
 
+if (global.paused)
+    exit;
+
 if !instance_exists(obj_Player)
     exit;
 

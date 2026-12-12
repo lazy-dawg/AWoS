@@ -1,5 +1,8 @@
 ///@desc Move, track, and explode
 
+if (global.paused)
+    exit;
+
 //Track Mouse
 if point_distance(x,y,obj_Player.x,obj_Player.y) < point_distance(mouse_x,mouse_y,obj_Player.x,obj_Player.y)
     dir = angle_lerp(dir, point_direction(x,y,mouse_x,mouse_y), 0.4);

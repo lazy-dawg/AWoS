@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"snd_ButtonPress",
+  "%Name":"snd_Button_Press",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -12,7 +12,7 @@
   "conversionMode":0,
   "duration":0.04312925,
   "exportDir":"",
-  "name":"snd_ButtonPress",
+  "name":"snd_Button_Press",
   "parent":{
     "name":"Sounds",
     "path":"folders/Sounds.yy",
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":22050,
-  "soundFile":"snd_ButtonPress.wav",
+  "soundFile":"snd_Button_Press.wav",
   "volume":1.0,
 }

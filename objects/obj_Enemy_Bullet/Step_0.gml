@@ -1,6 +1,7 @@
 ///@desc Run damage and motion events
 
-damage_step(false);
+if (global.paused)
+    exit;
 
 //Motion
 x += lengthdir_x(spd, dir);

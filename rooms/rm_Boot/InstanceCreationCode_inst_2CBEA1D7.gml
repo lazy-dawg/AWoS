@@ -1,4 +1,6 @@
 messages = [ 
+@"Made By Lazy Dawg with <3
+for the MFG Gambler's Jam",
 @"Please Enter Credentials
 > Username: Admin
 > Password: ***********

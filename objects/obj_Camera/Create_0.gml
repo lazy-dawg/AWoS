@@ -16,13 +16,11 @@ draw_set_font(fnt_Main);
     
     camera_set_view_size(CAMERA, camera_width, camera_height);
     
-    window_max_scale = 10
-    window_scale = 6;
-    window_width = display_get_width()/window_max_scale * window_scale;
-    window_height = display_get_height()/window_max_scale * window_scale;
-    
+    window_width = 1280;
+    window_height = 720;
+    surface_resize(application_surface, window_width * 2, window_height * 2);    
+
     window_set_size(window_width, window_height);
-    surface_resize(application_surface, window_width, window_height);
     
     alarm[0] = 1;
 
@@ -96,7 +94,7 @@ horrifi_chromaticab_set(true, 0.1)
 horrifi_scanlines_set(true, 0.1)
 horrifi_vhs_set(false, 0)
 horrifi_vignette_set(false, 0, 0)
-horrifi_crt_set(true, 3)
+horrifi_crt_set(true, 2)
 horrifi_noise_set(true, 0.05)
 
 #endregion
